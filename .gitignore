@@ -1,0 +1,10 @@
+config.php
+.env
+
+# Uploaded user files
+uploads/properties/*
+!uploads/properties/.htaccess
+
+# Local backups
+*.zip
+*.bak
